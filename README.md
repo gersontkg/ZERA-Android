@@ -6,7 +6,7 @@ Site: https://blank-zeroframe.vercel.app
 
 ## Baixar
 
-- **PC (Windows 10 ou 11):** [ZERA-PC.zip](../../releases/download/pc-teste-1/ZERA-PC.zip), cerca de 1,3 GB. Extraia tudo e abra `ZERA.exe`.
+- **PC (Windows 10 ou 11):** [ZERA-PC.zip](../../releases/download/pc-teste-1/ZERA-PC.zip), cerca de 1 GB. Extraia tudo e abra `ZERA.exe`.
 - **Android:** [ZERA-Android.apk](../../releases/download/teste-1/ZERA-Android.apk), cerca de 415 MB. Use o Wi-Fi.
 
 ## Antes de instalar
